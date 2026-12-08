@@ -14,8 +14,8 @@ Keluaran `flutter --version` pada komputer ini:
 
 ```text
 Flutter 3.47.7 • channel stable • https://github.com/flutter/flutter.git
-Framework • revision abaf9c5237 (8 weeks ago) • 2026-10-08 09:51:21 -0700
-Engine • hash d8a2d6c768c334d53e16277f837970ffa1e2de81 (revision deb287481e) (1 months ago) • 2026-10-07 17:09:12.000Z
+Framework • revision abaf9c5237 (9 weeks ago) • 2026-10-08 09:51:21 -0700
+Engine • hash d8a2d6c768c334d53e16277f837970ffa1e2de81 (revision deb287481e) (2 months ago) • 2026-10-07 17:09:12.000Z
 Tools • Dart 3.13.5 • DevTools 2.60.0
 ```
 
@@ -31,16 +31,18 @@ Hasil pemeriksaan: Flutter dan Android toolchain siap digunakan. Visual Studio b
 
 ## Kendala dan solusi
 
-Isi berdasarkan kendala yang benar-benar dialami saat mengerjakan tugas.
-
-| Kendala | Solusi |
-|---|---|
-| TODO | TODO |
-| TODO | TODO |
+| No | Kendala | Penyebab | Solusi |
+|---:|---|---|---|
+| 1 | `flutter doctor` menampilkan `[X] Visual Studio - develop Windows apps` (Visual Studio not installed) | Visual Studio belum terpasang dan hanya dibutuhkan untuk membangun aplikasi desktop Windows | Diabaikan karena target tugas ini Android. Komponen wajib (Flutter, Android toolchain, Connected device) sudah bertanda [✓] |
+| 2 | `flutter test` bawaan gagal setelah main.dart diganti | widget_test.dart bawaan masih menguji aplikasi counter (tombol + dan angka) | Test diganti agar mengecek teks "Hello, World!" dan tombol "Sapa". Bagian ini dikerjakan dengan bantuan AI agent, lalu saya baca dan pahami hasilnya |
 
 ## Pernyataan penggunaan AI
 
-Kerangka proyek, kode `main.dart`, test, dan kerangka README ini dibuat dengan bantuan AI coding agent. Saya telah membaca serta memahami kode tersebut. TODO: tambahkan hal yang saya pelajari.
+Saya menggunakan AI coding agent untuk membuat kerangka proyek, kode lib/main.dart (termasuk tombol Sapa), widget test, dan kerangka README. Setelah itu saya membaca kode tersebut, menjalankannya di perangkat Android, dan mengganti identitas dengan data saya sendiri. Esai dan bagian kendala saya periksa dan sesuaikan sendiri.
+
+### Yang saya pelajari
+
+- TODO: [TULIS 2-3 POIN ANDA DI SINI]
 
 ## Esai: Native vs Hybrid vs Cross-platform
 
