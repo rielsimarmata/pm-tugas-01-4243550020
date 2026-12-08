@@ -1,17 +1,63 @@
-# hello_unimed
+# Tugas Rutin 1 — Hello World Flutter
 
-A new Flutter project.
+## Identitas
 
-## Getting Started
+- Nama: `NAMA_LENGKAP`
+- NIM: `NIM_SAYA`
+- Kelas: `KELAS_SAYA`
+- Mata Kuliah: Pemrograman Mobile 3KOM40215
+- Pertemuan: 1
 
-This project is a starting point for a Flutter application.
+## Versi Flutter
 
-A few resources to get you started if this is your first Flutter project:
+Keluaran `flutter --version` pada komputer ini:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```text
+Flutter 3.47.7 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision abaf9c5237 (8 weeks ago) • 2026-10-08 09:51:21 -0700
+Engine • hash d8a2d6c768c334d53e16277f837970ffa1e2de81 (revision deb287481e) (1 months ago) • 2026-10-07 17:09:12.000Z
+Tools • Dart 3.13.5 • DevTools 2.60.0
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tangkapan layar flutter doctor
+
+![flutter doctor](screenshots/flutter-doctor.png)
+
+Hasil pemeriksaan: Flutter dan Android toolchain siap digunakan. Visual Studio belum terpasang, sehingga pengembangan aplikasi Windows desktop belum siap; untuk mengaktifkannya, pasang Visual Studio dengan workload **Desktop development with C++**. Hal ini tidak menghalangi target Android tugas ini.
+
+## Tangkapan layar aplikasi
+
+![aplikasi](screenshots/aplikasi.png)
+
+## Kendala dan solusi
+
+Isi berdasarkan kendala yang benar-benar dialami saat mengerjakan tugas.
+
+| Kendala | Solusi |
+|---|---|
+| TODO | TODO |
+| TODO | TODO |
+
+## Pernyataan penggunaan AI
+
+Kerangka proyek, kode `main.dart`, test, dan kerangka README ini dibuat dengan bantuan AI coding agent. Saya telah membaca serta memahami kode tersebut. TODO: tambahkan hal yang saya pelajari.
+
+## Esai: Native vs Hybrid vs Cross-platform
+
+TODO: tulis ulang dengan kata-kata sendiri, 150-250 kata.
+
+- **Native**
+  - Definisi: TODO
+  - Kelebihan: TODO
+  - Kekurangan: TODO
+  - Contoh kasus yang tepat: TODO
+- **Hybrid**
+  - Definisi: TODO
+  - Kelebihan: TODO
+  - Kekurangan: TODO
+  - Contoh kasus yang tepat: TODO
+- **Cross-platform**
+  - Definisi: TODO
+  - Kelebihan: TODO
+  - Kekurangan: TODO
+  - Contoh kasus yang tepat: TODO
