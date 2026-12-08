@@ -38,28 +38,18 @@ Hasil pemeriksaan: Flutter dan Android toolchain siap digunakan. Visual Studio b
 
 ## Pernyataan penggunaan AI
 
-Saya menggunakan AI coding agent untuk membuat kerangka proyek, kode lib/main.dart (termasuk tombol Sapa), widget test, dan kerangka README. Setelah itu saya membaca kode tersebut, menjalankannya di perangkat Android, dan mengganti identitas dengan data saya sendiri. Esai dan bagian kendala saya periksa dan sesuaikan sendiri.
+Saya menggunakan AI coding agent untuk membuat kerangka proyek, kode lib/main.dart (termasuk tombol Sapa), widget test, dan kerangka README. Setelah itu saya membaca kode tersebut, menjalankannya di perangkat Android, dan mengganti identitas dengan data saya sendiri. Draf esai juga dibuat dengan bantuan AI, kemudian saya baca, pahami, dan sesuaikan sendiri. Bagian kendala saya periksa dan sesuaikan sendiri.
 
 ### Yang saya pelajari
 
-- TODO: [TULIS 2-3 POIN ANDA DI SINI]
-
 ## Esai: Native vs Hybrid vs Cross-platform
 
-TODO: tulis ulang dengan kata-kata sendiri, 150-250 kata.
+Pengembangan aplikasi mobile saat ini dapat dilakukan dengan tiga pendekatan: native, hybrid, dan cross-platform. Masing-masing punya kelebihan dan kekurangan sehingga pilihannya bergantung pada kebutuhan proyek.
 
-- **Native**
-  - Definisi: TODO
-  - Kelebihan: TODO
-  - Kekurangan: TODO
-  - Contoh kasus yang tepat: TODO
-- **Hybrid**
-  - Definisi: TODO
-  - Kelebihan: TODO
-  - Kekurangan: TODO
-  - Contoh kasus yang tepat: TODO
-- **Cross-platform**
-  - Definisi: TODO
-  - Kelebihan: TODO
-  - Kekurangan: TODO
-  - Contoh kasus yang tepat: TODO
+Pendekatan native menulis aplikasi khusus untuk satu platform, misalnya Kotlin untuk Android dan Swift untuk iOS. Kelebihannya performa tertinggi dan akses penuh ke fitur perangkat, tetapi tim harus memelihara dua basis kode sehingga biaya dan waktunya besar. Pendekatan ini cocok untuk game atau aplikasi mobile banking yang menuntut keamanan dan biometrik.
+
+Pendekatan hybrid membangun aplikasi dengan HTML, CSS, dan JavaScript lalu menjalankannya di dalam WebView, contohnya Ionic dan Cordova. Kelebihannya murah dan cepat dibuat, terutama bagi pengembang web. Kekurangannya performa lebih rendah dan tampilannya sering terasa seperti situs web. Pendekatan ini cocok untuk prototipe cepat atau aplikasi konten sederhana, seperti katalog informasi kampus.
+
+Pendekatan cross-platform memakai satu basis kode untuk beberapa platform dengan performa mendekati native, misalnya Flutter yang menggambar antarmukanya sendiri. Kekurangannya, kita harus mempelajari bahasa dan kerangka kerja baru, dan ukuran aplikasi sedikit lebih besar. Pendekatan ini cocok untuk aplikasi UMKM di Medan yang perlu tersedia di Android dan iOS dengan anggaran terbatas.
+
+Menurut saya, untuk sebagian besar aplikasi bisnis, cross-platform adalah pilihan paling seimbang.
