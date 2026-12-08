@@ -38,7 +38,7 @@ Hasil pemeriksaan: Flutter dan Android toolchain siap digunakan. Visual Studio b
 
 ## Pernyataan penggunaan AI
 
-Saya menggunakan AI coding agent untuk membuat kerangka proyek, kode lib/main.dart (termasuk tombol Sapa), widget test, dan kerangka README. Setelah itu saya membaca kode tersebut, menjalankannya di perangkat Android, dan mengganti identitas dengan data saya sendiri. Draf esai juga dibuat dengan bantuan AI, kemudian saya baca, pahami, dan sesuaikan sendiri. Bagian kendala saya periksa dan sesuaikan sendiri.
+Saya menggunakan AI coding agent untuk membuat kerangka proyek. Setelah itu saya membaca kode tersebut, menjalankannya di perangkat Android, dan mengganti identitas dengan data saya sendiri. Draf esai juga dibuat dengan bantuan AI, kemudian saya baca, pahami, dan sesuaikan sendiri. Bagian kendala saya periksa dan sesuaikan sendiri.
 
 ### Yang saya pelajari
 
