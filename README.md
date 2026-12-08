@@ -2,9 +2,9 @@
 
 ## Identitas
 
-- Nama: `NAMA_LENGKAP`
-- NIM: `NIM_SAYA`
-- Kelas: `KELAS_SAYA`
+- Nama: `Jhon Gabriel Simarmata`
+- NIM: `4243550020`
+- Kelas: `PSIK 24C`
 - Mata Kuliah: Pemrograman Mobile 3KOM40215
 - Pertemuan: 1
 

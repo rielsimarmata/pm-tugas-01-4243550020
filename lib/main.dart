@@ -40,9 +40,9 @@ class HelloPage extends StatelessWidget {
               style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 12),
-            const Text('Nama : NAMA_LENGKAP'),
-            const Text('NIM : NIM_SAYA'),
-            const Text('Kelas : KELAS_SAYA'),
+            const Text('Nama : Jhon Gabriel Simarmata'),
+            const Text('NIM : 4243550020'),
+            const Text('Kelas : PSIK 24C'),
             const SizedBox(height: 16),
             ElevatedButton.icon(
               onPressed: () {
